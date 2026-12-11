@@ -1,3 +1,19 @@
+# Fitness Training Center Management
+
+**Earlier academic and technical portfolio · Asfi Ahmed**
+
+Academic group application for managing membership, trainers and packages using an MVC approach.
+
+[Application source](gym)
+
+[Back to professional portfolio](https://github.com/borobhai047)
+
+> Educational project. Historical setup instructions and dependencies have not been retested; do not treat this as production-ready software.
+
+---
+
+## Original project documentation
+
 #### Group Members
 - Wasiul Islam 1822615
 - Asfi Ahmed 1822729
